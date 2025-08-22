@@ -1,0 +1,28 @@
+{
+  "name": "auto-deploy",
+  "version": "1.0.0",
+  "description": "自动部署系统，通过webhook触发更新",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": [
+    "deploy",
+    "webhook",
+    "ssh"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "hono": "^4",
+    "node-ssh": "^13.1.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "@hono/node-server": "^1.19.0",
+    "@types/node": "^24.3.0",
+    "nodemon": "^3.0.2"
+  }
+}
